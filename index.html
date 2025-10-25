@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carnaval Brasileiro</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lobster&display=swap"
+    rel="stylesheet" />
+
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Cabeçalho -->
+  <header class="cabecalho" role="banner">
+    <div class="container-cabecalho">
+      <div class="logo">
+        <h1 tabindex="0">Carnaval!</h1>
+      </div>
+
+      <div class="menu-e-acessibilidade">
+        <nav class="menu" role="navigation" aria-label="Menu principal">
+          <ul>
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#historia">História</a></li>
+            <li><a href="#cultura">Cultura e Curiosidades</a></li>
+            <li><a href="#desfiles">Blocos e Desfiles</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <button id="btn-hamburger" class="btn-hamburger" aria-label="Abrir menu de navegação">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="conteudo">
+    <section id="hero" class="heroi" aria-labelledby="titulo-hero">
+      <canvas class="confete-canvas" aria-hidden="true"></canvas>
+
+      <div class="container heroi-inner">
+        <div class="texto-hero">
+          <div class="acoes-acessibilidade">
+            <button id="btn-fonte" class="btn-acess" tabindex="-1">A+</button>
+            <button id="btn-fonte-menos" class="btn-acess" tabindex="-1">A-</button>
+            <button id="btn-contraste" class="btn-acess" tabindex="-1">🔳</button>
+            <button id="btn-tema" class="btn-acess" tabindex="-1">🌙</button>
+            <button id="btn-confete" class="btn-acess" tabindex="-1">🎊 Ativar Confetes</button>
+          </div>
+
+
+          <br />
+
+          <h2 id="titulo-hero" tabindex="0">Carnaval: A Maior Festa Popular do Mundo!</h2>
+          <p class="subtitulo" tabindex="0">Tradição, alegria e cultura que contagiam o Brasil inteiro.</p>
+
+          <a href="#historia" class="btn-primario" aria-label="Ir para a seção História do Carnaval">Conheça a
+            História</a>
+          <a href="#desfiles" class="btn-secundario" aria-label="Ir para a seção Desfiles e Blocos de Carnaval">Veja os
+            Desfiles</a>
+        </div>
+
+        <div class="imagem-destaque">
+          <video autoplay muted loop playsinline
+            aria-label="Vídeo do Sambódromo do Rio de Janeiro com desfiles de carnaval">
+            <source src="img/sambódromoRio.mp4" type="video/mp4" />
+            Seu navegador não suporta vídeos HTML5.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section id="historia" class="secao" aria-labelledby="titulo-historia">
+      <div class="container">
+        <h3 id="titulo-historia" tabindex="0">História do Carnaval</h3>
+
+        <p class="subtitulo" tabindex="0">
+          Do folclore rural e do entrudo europeu à explosão de criatividade dos blocos de rua e a grandiosidade das
+          escolas de samba, o Carnaval brasileiro é um caldeirão cultural em constante evolução.
+        </p>
+
+        <div class="linha-do-tempo">
+          <div class="item-tempo" tabindex="0">
+            <strong>Antes de 1700: As Raízes Europeias</strong>
+            <p>O precursor do Carnaval foi o Entrudo, uma festa rude de origem portuguesa, marcada por brincadeiras de
+              mau gosto, como jogar água e farinha nas pessoas.</p>
+          </div>
+
+          <div class="item-tempo" tabindex="0">
+            <strong>Século XIX: O Novo Carnaval da Elite</strong>
+            <p>Bailes de máscaras e sociedades carnavalescas surgiram inspirados em Paris, substituindo o Entrudo e
+              trazendo carros alegóricos e fantasias luxuosas.</p>
+          </div>
+
+          <div class="item-tempo" tabindex="0">
+            <strong>1870-1920: Influências Africanas e o Nascimento do Samba</strong>
+            <p>Com influências africanas, nasce o samba carioca nos morros e os blocos de cordões e ranchos
+              carnavalescos.</p>
+          </div>
+
+          <div class="item-tempo" tabindex="0">
+            <strong>1928: O Berço das Escolas de Samba</strong>
+            <p>No Rio de Janeiro é fundada a Deixa Falar, primeira escola de samba, iniciando o formato moderno dos
+              desfiles.</p>
+          </div>
+
+          <div class="item-tempo" tabindex="0">
+            <strong>Evolução Regional: O Frevo e o Axé</strong>
+            <p>Em Recife e Olinda o ritmo é o Frevo; em Salvador, o Axé e os trios elétricos marcam a festa.</p>
+          </div>
+
+          <div class="item-tempo" tabindex="0">
+            <strong>Século XXI: A Ascensão dos Blocos de Rua Modernos</strong>
+            <p>O Carnaval de rua ressurge em todo o país com blocos organizados e diversidade de ritmos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CULTURA -->
+    <section id="cultura" class="secao" aria-labelledby="titulo-cultura">
+      <div class="container">
+        <h3 id="titulo-cultura" tabindex="0">Curiosidades e Cultura do Carnaval</h3>
+
+        <div class="cards-cultura">
+          <div class="card-cultura" tabindex="0">
+            <span class="icone" aria-hidden="true">🎭</span>
+            <h4>Máscaras e Fantasias</h4>
+            <p>Fantasias coloridas e criativas usadas nos desfiles.</p>
+          </div>
+
+          <div class="card-cultura" tabindex="0">
+            <span class="icone" aria-hidden="true">🥁</span>
+            <h4>Samba e Axé</h4>
+            <p>Ritmos que contagiam foliões e turistas.</p>
+          </div>
+
+          <div class="card-cultura" tabindex="0">
+            <span class="icone" aria-hidden="true">🎶</span>
+            <h4>Marchinhas e Tradições</h4>
+            <p>Marchinhas clássicas e brincadeiras de rua.</p>
+          </div>
+
+          <div class="card-cultura" tabindex="0">
+            <span class="icone" aria-hidden="true">🎆</span>
+            <h4>Carnaval Sustentável e Inclusivo</h4>
+            <p>Iniciativas para tornar o Carnaval acessível a todos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESFILES -->
+    <section id="desfiles" class="secao" aria-labelledby="titulo-desfiles">
+      <h3 id="titulo-desfiles" tabindex="0">Locais de Desfiles e Blocos Famosos</h3>
+
+      <div class="blocos">
+        <div class="card-desfile" tabindex="0">
+          <img src="img/rio.jpg" alt="Sambódromo do Rio de Janeiro" />
+          <h4>Sambódromo do Rio</h4>
+        </div>
+
+        <div class="card-desfile" tabindex="0">
+          <img src="img/Barra-Ondina.jpg" alt="Circuito Barra-Ondina em Salvador" />
+          <h4>Circuito Barra-Ondina (Salvador)</h4>
+        </div>
+
+        <div class="card-desfile" tabindex="0">
+          <img src="img/galo.jpg" alt="Desfile do Galo da Madrugada em Recife" />
+          <h4>Galo da Madrugada (Recife)</h4>
+        </div>
+
+        <div class="card-desfile" tabindex="0">
+          <img src="img/olinda.jpg" alt="Bonecos gigantes de Olinda" />
+          <h4>Olinda e seus Bonecos Gigantes</h4>
+        </div>
+
+        <div class="card-desfile" tabindex="0">
+          <img src="img/sp.jpg" alt="Blocos de rua de São Paulo" />
+          <h4>Blocos de Rua de SP</h4>
+        </div>
+
+        <div class="card-desfile" tabindex="0">
+          <img src="img/ZéPereira.jpg" alt="Desfile Zé Pereira dos Lacaios em Ouro Preto, Minas Gerais" />
+          <h4>Zé Pereira dos Lacaio Ouro Preto</h4>
+        </div>
+      </div>
+
+      <div class="tabela-programacao-wrapper" tabindex="0">
+        <table class="tabela-programacao" aria-label="Tabela de programação dos desfiles de carnaval">
+          <thead>
+            <tr>
+              <th scope="col">Dia</th>
+              <th scope="col">Local</th>
+              <th scope="col">Evento</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Sexta</td>
+              <td>Sambódromo do Rio</td>
+              <td>Série Ouro (Acesso)</td>
+            </tr>
+            <tr>
+              <td>Sábado</td>
+              <td>Anhembi (SP)</td>
+              <td>Grupo Especial (1ª noite)</td>
+            </tr>
+            <tr>
+              <td>Domingo</td>
+              <td>Sambódromo do Rio</td>
+              <td>Grupo Especial (1ª noite)</td>
+            </tr>
+            <tr>
+              <td>Segunda</td>
+              <td>Sambódromo do Rio</td>
+              <td>Grupo Especial (2ª noite)</td>
+            </tr>
+            <tr>
+              <td>Terça</td>
+              <td>Olinda/Recife</td>
+              <td>Desfile do Galo da Madrugada</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="secao" aria-labelledby="titulo-galeria">
+      <h3 id="titulo-galeria" tabindex="0">Carnaval em Cores e Sorrisos</h3>
+
+      <div class="container">
+        <div class="grade-galeria">
+          <figure class="foto" tabindex="0">
+            <img src="img/mascara.jpg" alt="Máscara de Carnaval colorida" />
+            <figcaption>Máscaras coloridas</figcaption>
+          </figure>
+
+          <figure class="foto" tabindex="0">
+            <img src="img/desfile.jpg" alt="Desfile de escola de samba" />
+            <figcaption>Desfiles de samba</figcaption>
+          </figure>
+
+          <figure class="foto" tabindex="0">
+            <img src="img/ruas.jpg" alt="Bloco de rua com foliões fantasiados" />
+            <figcaption>Blocos de rua</figcaption>
+          </figure>
+
+          <figure class="foto" tabindex="0">
+            <img src="img/tradicoes.jpg" alt="Tradições regionais do carnaval" />
+            <figcaption>Tradições regionais</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao" aria-labelledby="titulo-contato">
+      <h3 id="titulo-contato" tabindex="0">Contato</h3>
+
+      <div class="container">
+        <form class="form-contato" aria-label="Formulário de contato">
+          <label for="nome">Nome</label>
+          <input id="nome" type="text" placeholder="Digite seu nome" required />
+
+          <label for="email">E-mail</label>
+          <input id="email" type="email" placeholder="Digite seu e-mail" required />
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" placeholder="Escreva sua mensagem" rows="4" required></textarea>
+
+          <button type="submit" class="btn-enviar" aria-label="Enviar mensagem">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+ <footer class="rodape" role="contentinfo">
+    <div class="container">
+        <!-- Parte superior do footer -->
+        <div class="rodape-superior">
+            <!-- Coluna sobre o site -->
+            <div class="coluna-rodape">
+                <h4 tabindex="0">Carnaval Brasileiro</h4>
+                <p tabindex="0">Celebrando a maior festa popular do mundo! Nosso site é dedicado a compartilhar a riqueza cultural, história e alegria do Carnaval brasileiro.</p>
+                <div class="redes-sociais">
+                    <a href="#" aria-label="Siga-nos no Facebook" class="icone-social">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="#" aria-label="Siga-nos no Instagram" class="icone-social">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="#" aria-label="Siga-nos no YouTube" class="icone-social">
+                        <i data-feather="youtube"></i>
+                    </a>
+                    <a href="#" aria-label="Siga-nos no TikTok" class="icone-social">
+                        <i data-feather="music"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna links rápidos -->
+            <div class="coluna-rodape">
+                <h4 tabindex="0">Links Rápidos</h4>
+                <ul>
+                    <li><a href="#hero" aria-label="Voltar ao início">Início</a></li>
+                    <li><a href="#historia" aria-label="Ir para História">História</a></li>
+                    <li><a href="#cultura" aria-label="Ir para Cultura">Cultura</a></li>
+                    <li><a href="#desfiles" aria-label="Ir para Desfiles">Desfiles</a></li>
+                    <li><a href="#galeria" aria-label="Ir para Galeria">Galeria</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna carnavais famosos -->
+            <div class="coluna-rodape">
+                <h4 tabindex="0">Carnavais Famosos</h4>
+                <ul>
+                    <li><a href="#" aria-label="Saiba mais sobre Rio de Janeiro">Rio de Janeiro</a></li>
+                    <li><a href="#" aria-label="Saiba mais sobre São Paulo">São Paulo</a></li>
+                    <li><a href="#" aria-label="Saiba mais sobre Salvador">Salvador</a></li>
+                    <li><a href="#" aria-label="Saiba mais sobre Recife">Recife & Olinda</a></li>
+                    <li><a href="#" aria-label="Saiba mais sobre Minas Gerais">Minas Gerais</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna newsletter -->
+            <div class="coluna-rodape">
+                <h4 tabindex="0">Fique por Dentro</h4>
+                <p tabindex="0">Receba novidades sobre carnaval, dicas de blocos e programações.</p>
+                <form class="form-newsletter" aria-label="Formulário de newsletter">
+                    <div class="campo-newsletter">
+                        <input type="email" placeholder="Seu melhor e-mail" aria-label="Digite seu e-mail" required>
+                        <button type="submit" aria-label="Assinar newsletter">
+                            <i data-feather="send"></i>
+                        </button>
+                    </div>
+                </form>
+                <div class="selo-acessibilidade">
+                    <span class="icone-acessibilidade" aria-hidden="true">♿</span>
+                    <span tabindex="0">Site 100% Acessível</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divisor decorativo -->
+        <div class="divisor-rodape" aria-hidden="true">
+            <div class="mascara-divisor"></div>
+            <div class="tambor-divisor"></div>
+            <div class="pena-divisor"></div>
+        </div>
+
+        <!-- Parte inferior do footer -->
+        <div class="rodape-inferior">
+            <div class="direitos">
+                <p tabindex="0">&copy; 2025 Carnaval Brasileiro. Todos os direitos reservados.</p>
+                <p tabindex="0">Desenvolvido com ❤️ para celebrar nossa cultura</p>
+            </div>
+            
+            <div class="links-inferiores">
+                <a href="#" tabindex="0">Política de Privacidade</a>
+                <span aria-hidden="true">•</span>
+                <a href="#" tabindex="0">Termos de Uso</a>
+                <span aria-hidden="true">•</span>
+                <a href="#" tabindex="0">Acessibilidade</a>
+            </div>
+
+            <button id="btn-topo" class="voltar-topo" aria-label="Voltar ao topo da página">
+                <i data-feather="arrow-up"></i>
+                Topo
+            </button>
+        </div>
+    </div>
+
+    <!-- Elementos decorativos flutuantes -->
+    <div class="efeitos-rodape" aria-hidden="true">
+        <div class="elemento confete1">🎉</div>
+        <div class="elemento confete2">🎊</div>
+        <div class="elemento mascara-rodape">🎭</div>
+        <div class="elemento pena-rodape">🪶</div>
+    </div>
+</footer>
+
+  <script src="script.js"></script>
+  <script>feather.replace();</script>
+
+  <div class="efeitos-carnaval" aria-hidden="true">
+    <div class="elemento mascara1"></div>
+    <div class="elemento mascara2"></div>
+    <div class="elemento mascara3"></div>
+    <div class="elemento mascara4"></div>
+    <div class="elemento pena1"></div>
+    <div class="elemento pena2"></div>
+    <div class="elemento tambor1"></div>
+    <div class="elemento tambor2"></div>
+    <div class="elemento tambor3"></div>
+  </div>
+</body>
+
+</html>
